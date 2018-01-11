@@ -1,0 +1,7 @@
+DECRETO N° 883
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que el Presidente de la República, Profesor Salvador Sánchez Cerén, en cumplimiento a lo establecido en los artículos 131 Ordinal 15° y 158 de la Constitución, ha solicitado a esta Asamblea, se le conceda licencia para salir del territorio nacional, durante el período comprendido del 10 de enero al 30 de junio del presente año, a fin de realizar las misiones oficiales que a esta fecha se tienen ya previstas.
+II.- Que la licencia solicitada por el Presidente de la República ha sido ratificada personalmente, ante esta Asamblea, durante la Sesión Plenaria celebrada en esta misma fecha.
+POR TANTO,
+en uso de sus facultades Constitucionales, y de conformidad a lo dispuesto en los artículos 131, Ordinal 15° y 158 de la Constitución.
+DECRETA:
