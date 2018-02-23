@@ -1,0 +1,9 @@
+DECRETO N° 909
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que mediante Decreto Legislativo N° 490, de fecha 26 de julio de 2001, publicado en el Diario Oficial N° 153, Tomo N° 352, del 17 de agosto del mismo año, se emitió la Ley de la Producción, Industrialización y Comercialización de la Agroindustria Azucarera de El Salvador.
+II.- Que de conformidad con el artículo 4 de la Ley referida en el Considerando anterior, en el año 2001 fue creado el Consejo Salvadoreño de la Agroindustria Azucarera (CONSAA), como un Organismo Estatal con autonomía administrativa, adscrito al Ministerio de Economía, con personalidad jurídica y patrimonio propio, siendo la máxima autoridad para la aplicación de la citada Ley.
+III.- Que el artículo 16 de la referida Ley, regula que la Asamblea Legislativa, a propuesta del Ministerio de Hacienda, establecerá una contribución que deberán aportar los productores de caña y las centrales azucareras o ingenios por libra de azúcar extraída, debiendo ser recaudada dicha contribución por el citado Ministerio, la cual servirá para financiar el Presupuesto de Gastos e Inversiones anuales del Consejo Salvadoreño de la Agroindustria Azucarera (CONSAA).
+IV.- Que mediante Acuerdo No. 318-2-2017, de fecha 11 de diciembre de 2017, el Directorio del Consejo Salvadoreño de la Agroindustria Azucarera aprobó una contribución de SETECIENTAS SEIS MILLONÉSIMAS DE DÓLAR DE LOS ESTADOS UNIDOS DE AMÉRICA ($0.000706), por libra de azúcar extraída durante la zafra 2017/2018; por lo que se hace necesario aprobar la contribución que deberán aportar los productores de caña y las centrales azucareras o ingenios.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa del Presidente de la República, por medio del Ministro de Hacienda.
+DECRETA:
