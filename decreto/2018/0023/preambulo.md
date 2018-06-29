@@ -1,0 +1,8 @@
+DECRETO N° 23
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que La Asociación Pro Arte impulsa y promueve el desarrollo de la cultura artística con especial énfasis en la rama de música sinfónica, canto, danza y todo tipo de manifestaciones musicales.
+II.- Que la Orquesta Sinfónica Juvenil está dirigida por la Asociación Pro Arte de El Salvador, que es una institución apolítica y sin fines de lucro creada en 1960, y que desde su constitución trabaja constantemente por su desarrollo y el de la cultura en general en el país.
+III.- Que la Orquesta Sinfónica Juvenil es un programa gratuito de inversión social a través de la música, inclusivo, plural y con equidad para la juventud salvadoreña; que lleva más de 20 años de trayectoria proveyendo oportunidades de formación musical y desarrollo a jóvenes de El Salvador; y que de esa manera suma a los esfuerzos nacionales de promoción de la juventud, difusión cultural y desarrollo creativo haciendo del talento musical una herramienta que cambia vidas y transforma realidades, cuya finalidad principal es alejar a los niños, niñas y jóvenes de la violencia por medio de la música.
+IV.- Por lo que estando en vísperas del inicio de la temporada de conciertos y ensayos 2018, con funciones programadas en el Teatro Presidente: 16, 17 y 18 de mayo; 18 y 20 de julio; 17, 18 y 19 de octubre; 5, 6, 7 y 8 de diciembre, es procedente exonerarlos del pago de impuestos que pueda generar el uso de dicho teatro. POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa de los Diputados Bonner Francisco Jiménez Belloso y Juan Alberto Valiente de la Legislatura 2015-2018.
+DECRETA:
