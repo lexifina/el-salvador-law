@@ -1,0 +1,8 @@
+DECRETO N° 54
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que por Decreto Legislativo N° 17 de fecha 31 de mayo de 2018, publicado en el Diario Oficial N° 103, Tomo N° 419, del 6 de junio del mismo año, esta Asamblea autorizó al Órgano Ejecutivo en el Ramo de Hacienda, para que por medio de su Titular o del representante que él designare, suscribiera en nombre del Estado y Gobierno de la República de El Salvador, un Contrato de Préstamo con el Banco Interamericano de Desarrollo (BID), denominado “Programa de Fortalecimiento Fiscal para el Crecimiento Inclusivo”, por un monto de hasta TRESCIENTOS CINCUENTA MILLONES DE DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA (US$350,000,000.00), que serán utilizados para complementar el Financiamiento del Presupuesto General del Estado del Ejercicio Fiscal 2018, préstamo que por tener mejores condiciones crediticias en términos de plazo y tasa de interés, sustituirá la operación de emisión de Títulos Valores, autorizada mediante Decreto Legislativo N° 877 de fecha 5 de enero de 2018, publicado en el Diario Oficial N° 3, Tomo N° 418 de fecha 5 de enero del mismo año.
+II.- Que el referido Contrato de Préstamo fue suscrito el 25 de junio de 2018 por el señor Ministro de Hacienda, en correspondencia a la autorización conferida por el Decreto Legislativo N° 17 antes relacionado.
+III.- Que en razón de que se han satisfecho las exigencias de orden legal requeridas en nuestra legislación, procede aprobar el Contrato de Préstamo antes relacionado, que ha sido sometido a esta Asamblea, para lo cual se ha dado cumplimiento a lo establecido en el artículo 148 de la Constitución de la República.
+POR TANTO,
+en uso de sus facultades Constitucionales.
+DECRETA:
