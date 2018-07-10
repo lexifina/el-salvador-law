@@ -1,0 +1,11 @@
+DECRETO N° 31
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que el Art. 101 de la Constitución de la República, señala que el Estado promoverá el desarrollo económico y social mediante el incremento de la producción, la productividad y la racional utilización de los recursos y que, con igual finalidad, fomentará los diversos sectores de la producción y defenderá el interés de los consumidores.
+II.- Que el Art. 246 de la Constitución de la República, entre otros aspectos, señala, que el interés público tiene primacía sobre el interés privado, y dado que el espectro radioeléctrico es un bien del Estado, que puede ser otorgado mediante concesión, licencia o autorización para el uso y explotación de cualquier persona natural o jurídica, se vuelve entonces necesaria su regulación, con miras a la consecución del bien común.
+III.- Que mediante Decreto Legislativo N° 142, de fecha 6 de noviembre de 1997, publicado en el Diario Oficial N° 218, Tomo N° 337, del 21 del mismo mes y año, se emitió la Ley de Telecomunicaciones.
+IV.- Que el espectro radioeléctrico constituye un recurso natural intangible, de carácter limitado, que forma parte de los bienes de dominio público, y cuya regulación, administración y protección corresponden al Estado, el cual debe garantizar su uso racional y equitativo, buscando el bien común.
+V.- Que diversas instituciones del Estado necesitan utilizar cierta porción del espectro radioeléctrico para desarrollar sus actividades, en aras de cumplir sus atribuciones, brindar servicios públicos y atender las necesidades de la población, para lo cual requieren de la autorización correspondiente.
+VI.- Que es conveniente exonerar a las instituciones del Estado y a las municipalidades, a excepción de las instituciones autónomas que generan ingresos propios, de la tasa que causa la autorización que se les concede para el uso del espectro radioeléctrico, y que deben pagar a la Superintendencia General de Electricidad y Telecomunicaciones al inicio de cada año, con recursos procedentes del Fondo General del Estado. Las municipalidades no podrán transferir dichos derechos. POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa del Presidente de la República, por medio del Ministro de Economía.
+DECRETA la siguiente:
+REFORMA A LA LEY DE TELECOMUNICACIONES
