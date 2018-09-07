@@ -1,0 +1,9 @@
+DECRETO N° 104
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que por Decreto Legislativo N° 48, de fecha 28 de junio del 2018, publicado en el Diario Oficial N° 131, Tomo N° 420, del 16 de julio del mismo año, se exoneró del pago de todo tipo de impuestos, incluyendo los municipales y derechos migratorios, que puedan causar las presentaciones en el país del “Circo Hermanos Segovia de la República Guatemalteca”, a favor de la Fundación en Pro de los Artistas Adultos Mayores Circenses (FEPAMAC).
+II.- Que por haber tenido inconvenientes con la entrega del predio en el Municipio de San Salvador, en donde se realizarían las funciones, en el momento que estaban programadas, se solicita el cambio de las fechas para realizar las presentaciones del mencionado circo.
+III.- Que con el propósito de contribuir a que la Fundación cumpla con sus objetivos, los cuales están detallados en el Decreto relacionado, es procedente reformar el inciso primero del artículo 1, en el sentido se cambiar las fechas de las presentaciones del referido circo.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa del Diputado Tomás Emilio Corea Fuentes y con el apoyo de los Diputados Norma Cristina Cornejo Amaya, Rina Idalia Araujo de Martinez, Dina Yamileth Argueta Avelar, Yolanda Anabel Belloso Salazar, Catalino Antonio Castillo Argueta, Rosa Alma Cruz Marinero, Nidia Díaz, Juan Manuel de Jesús Flores Cornejo, Carlos Alberto García, María Elizabeth Gómez Perla, Norma Guísela Herrera de Portillo, Audelia Guadalupe López de Kleutgens, Hortensia Margarita López Quintana, Alexandra Ramírez Aguilar, Milton Ricardo Ramírez Garay, Daniel Alcides Reyes Rubio, Jaime Orlando Sandoval Leiva y Javier Antonio Valdéz Castillo.
+DECRETA:
+REFORMA AL DECRETO LEGISLATIVO N° 48, DE FECHA 28 DE JUNIO DEL 2018, PUBLICADO EN EL DIARIO OFICIAL N° 131, TOMO N° 420, DEL 16 DE JULIO DEL MISMO AÑO
