@@ -1,0 +1,7 @@
+DECRETO N° 116
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que la Iglesia Católica, Apostólica y Romana, en El Salvador, Arquidiócesis de San Salvador, a través de su Radio Paz 88.5 FM, la cual tiene 22 años de fundación, ha previsto realizar un concierto con el grupo SIERVAS el próximo sábado 22 de septiembre del presente año en el anfiteatro del Centro Internacional de Ferias y Convenciones -CIFCO- a partir de las 4:00 pm.
+II.- Que dicho grupo está compuesto por diez religiosas que pertenecen a la congregación “Siervas del Plan de Dios”, cuya sede es en Lima, Perú; ellas componen e interpretan canciones en ritmos modernos como pop, pop-rock y latínpop, combinando el violín, clarinete con modernos instrumentos como batería, guitarra eléctrica y bajo. Con su música ellas se ponen al servicio de los necesitados llevando un mensaje de esperanza y recaudan fondos, en esta ocasión será en favor de la Arquidiócesis de San Salvador, para realizar obras solidarias.
+III.- Que siendo que el grupo SIERVAS viene a realizar una actividad con fines benéficos y sin interés de lucro a favor de la Radio Paz 88.5 FM de la Arquidiócesis de San Salvador, es procedente exonerar de los impuestos que dicho concierto genere; así como del pago servicios, derechos migratorios y consulares, por el ingreso y salida del país de los artistas que integran el referido grupo.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa del Diputado Rodrigo Ávila Avilés. DECRETA:
