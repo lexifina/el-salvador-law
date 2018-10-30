@@ -1,0 +1,9 @@
+DECRETO N° 137
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que la Constitución de la República en el inciso segundo del artículo 63 prescribe: "El Salvador reconoce a los pueblos indígenas y adoptará políticas a fin de mantener y desarrollar su identidad étnica y cultural, cosmovisión, valores y espiritualidad”; principios que sustentan nuestra realidad histórica.
+II.- Que de conformidad con el artículo 131, Ordinal 22° de dicha Constitución, es facultad de este Órgano de Estado, conceder a poblaciones, títulos, distinciones honoríficas y gratificaciones compatibles con la forma de gobierno establecida.
+III.- Que el Municipio de Tacuba, Departamento de Ahuachapán, es un pueblo de origen precolombino que actualmente cuenta con una población de treinta y dos mil habitantes, en ella se encuentran comunidades indígenas y pobladores que poseen un patrimonio cultural derivado de las tradiciones Pre-Maya, Maya y Nahua, cuya antigüedad es constatable mediante vestigios arqueológicos de al menos 2,300 años, y que dan cuenta de contribuciones al calendario, innovaciones en la agricultura, sistemas de escritura y sistemas de gobierno en un territorio ancestral.
+IV.- Que las comunidades indígenas de Tacuba se destacan por poseer organización social originaria propia, fundamentada por una filosofía y cosmovisión precolombina. Estas comunidades conservan prácticas y costumbres propias en lo referido a la agricultura, educación, medicina, espiritualidad, vivienda, arte y vestimenta; revitalizan su idioma y mantienen un vínculo sagrado con el medio ambiente en el territorio donde habitan.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa del Diputado Damián Alegría; y de la Diputada y el Diputado de la Legislatura 2015-2018: Ana Marina Alvarenga Barahona y Yohalmo Edmundo Cabrera Chacón.
+DECRETA:
