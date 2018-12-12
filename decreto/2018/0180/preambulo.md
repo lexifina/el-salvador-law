@@ -1,0 +1,10 @@
+DECRETO N° 180
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que de conformidad con el Art. 159 de la Constitución, la seguridad pública estará a cargo de la Policía Nacional Civil, que será un cuerpo profesional, independiente de la Fuerza Armada y ajeno a toda actividad partidista, la cual tendrá a su cargo las funciones de policía urbana y policía rural que garanticen el orden, la seguridad y la tranquilidad pública, así como la colaboración en el procedimiento de investigación del delito, todo ello con apego a la Ley y estricto respeto a los derechos humanos.
+II.- Que mediante Decreto Legislativo N° 653, de fecha 6 de diciembre de 2001, publicado en el Diario Oficial N° 240, Tomo N° 353, del 19 de ese mismo mes y año, se emitió la Ley Orgánica de la Policía Nacional Civil de El Salvador.
+III.- Que la Policía Nacional Civil emite documentos denominados constancias de antecedentes policiales, en virtud que son exigidos por distintas Leyes, como requisito para trámites en instituciones públicas para el otorgamiento de permisos o prerrogativas, según lo establecido en la Ley de la Carrera Policial, Ley de Control y Regulación de Armas, Municiones, Explosivos y Artículos Similares, Ley de los Servicios Privados de Seguridad y Ley Especial para la Regulación y Control de las Actividades Relativas a la Pirotecnia.
+IV.- Que para el cumplimiento del objetivo establecido en el Considerando anterior y a fin de facilitar la obtención a los usuarios de tales constancias, se considera necesario consignar en una Ley, las facultades que tendrá la Policía Nacional Civil, para hacer constar los registros correspondientes, acorde a las consecuencias que pudieren derivarse para la defensa de la seguridad pública y la prevención del delito, en ponderación con la protección de los derechos y libertades de la ciudadanía.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa del Presidente de la República por medio del Ministro de Justicia y Seguridad Pública.
+DECRETA, la siguiente:
+REFORMA A LA LEY ORGÁNICA DE LA POLICÍA NACIONAL CIVIL DE EL SALVADOR
