@@ -1,0 +1,8 @@
+DECRETO N° 312
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que la Asociación ÁGAPE de El Salvador, es una institución benéfica de carácter social, cultural, cristiana y sin fines de lucro cuyos objetivos entre otros, son proteger y ayudar a todas las personas necesitadas; especialmente a los ancianos, niños y jóvenes.
+II.- Que para el logro de sus objetivos realizarán el evento denominado “XXII Banquete del Amor”, a realizarse el día 15 de mayo del presente año y cuyos ingresos serán destinados para cubrir los costos de los programas sociales que dicha Asociación atiende.
+III.- Que de conformidad a las facultades que a esta Asamblea Legislativa le confiere la Constitución de la República, es procedente exonerar del pago de impuestos incluyendo los municipales, que pueda causar la citada actividad.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa de la Diputada Mayteé Gabriela Iraheta Escalante con el apoyo de los Diputados: José Serafín Orantes Rodríguez, Yanci Guadalupe Urbina González, Miguel Ángel Alfaro, José Antonio Almendáriz Rivas, Julieta Arely Amaya de Pérez, Dina Yamileth Argueta Avelar, Yolanda Anabel Belloso Salazar, Raúl Beltrhan, Gerson Giovanny Guadrón Minero, Jorge Schafik Handal Vega Silva, Telma del Carmen Hernández Abarca, Norma Guísela Herrera de Portillo, Rocío Yamileth Menjivar Tejada, Manuel Heriberto Ortiz Escobar, Francisco Javier Pérez Alvarenga, Mario Antonio Ponce López, Milton Ricardo Ramírez Garay, Alexandra Ramírez Aguilar, María Vicenta Reyes Granados, Daniel Alcides Reyes Rubio, Eeileen Auxiliadora Romero Valle, Jaime Orlando Sandoval Leiva, José Luis Urías, Javier Antonio Valdéz Castillo y Reina Guadalupe Villalta.
+DECRETA:
