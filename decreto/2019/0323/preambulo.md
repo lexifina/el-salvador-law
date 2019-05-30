@@ -1,0 +1,8 @@
+DECRETO N° 323
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que el artículo 53 de la Constitución establece que el derecho a la educación y a la cultura es inherente a la persona humana; en consecuencia, es obligación y finalidad primordial del Estado su conservación, fomento y difusión.
+II.- Que la Fundación Ballet de El Salvador es una entidad de carácter social y cultural que coopera con organismos o entidades de utilidad pública, en beneficio directo de los habitantes de la República.
+III.- Que el trabajo de la Fundación Ballet de El Salvador se maneja a través de dos ejes principales, las Escuelas de la Fundación y la Compañía de Ballet de El Salvador, ambas dedicadas al enriquecimiento artístico de la danza en nuestro país, labor que se gestiona por medio del Programa de Becas, Ciclo de Presentaciones Didácticas, Conversatorios de Danza y Programas Especiales como las funciones familiares.
+IV.- Que debido a la falta de fondos para el presente año y estando en vísperas del inicio de la Temporada de Danza 2019, con funciones programadas en diferentes teatros del país, solicitan la exoneración de impuestos por el uso del Teatro Nacional de San Salvador para las fechas 18, 19, 20 y 21 de julio y 19, 20, 21 y 22 de diciembre; y del Teatro Presidente para las fechas 22, 24, 25 y 26 de mayo; 12, 13, 14 y 15 de junio; 4, 5, y 6 de octubre, y 4, 5, 6, 7 y 8 de diciembre del presente año, por lo que es procedente exonerar el pago de impuestos, incluyendo los municipales, que pueda causar la utilización de los teatros referidos.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa de la Diputada Margarita Escobar. DECRETA:
