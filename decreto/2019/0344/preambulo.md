@@ -1,0 +1,14 @@
+DECRETO N° 344
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que conforme al artículo 1 de la Constitución de la República, El Salvador reconoce a la persona humana como el origen y el fin de la actividad del Estado y que, en consecuencia, es su obligación asegurar a los habitantes, el goce de la libertad, la salud, el bienestar económico y la justicia social.
+II.- Que mediante el Decreto Legislativo N° 274, de fecha 31 de enero de 1986, publicado en el Diario Oficial N° 23, Tomo 290, del 5 de febrero del mismo año se decretó el Código Municipal.
+III.- Que el artículo 12 de la Constitución de la República, establece que toda persona a quien se impute un delito se presumirá inocente mientras no se pruebe su culpabilidad conforme a la Ley y en juicio público, en el que se le aseguren todas las garantías necesarias para su defensa.
+IV.- Que el artículo 16 de la Constitución de la República, establece que un mismo Juez no puede serlo en diversas instancias en una misma causa.
+V.- Que el artículo 18 de la Constitución de la República, establece que toda persona tiene derecho a dirigir sus peticiones por escrito, de manera decorosa, a las autoridades legalmente establecidas; a que se le resuelvan, y a que se le haga saber lo resuelto.
+VI.- Que el artículo 203 de la Constitución de la República, establece que los Municipios serán autónomos en lo económico, en lo técnico y en lo administrativo, y se regirán por un Código Municipal, que sentará los principios generales para su organización, funcionamiento y ejercicio de sus facultades autónomas.
+VII.- Que la Sala de lo Contencioso Administrativo de la Corte Suprema de Justicia ha valorado en sentencia de las catorce horas cincuenta y ocho minutos del día treinta de julio de dos mil diez, identificada con referencia 91-2008, que los recursos regulados en el Titulo X del Código Municipal, operan únicamente ante actos administrativos resultantes de un procedimiento de carácter sancionatorio incoado contra un administrado por infracción a la normativa en comento; contrario sensu, no procede contra cualquier decisión administrativa que emita la municipalidad; es decir, que todo administrado podrá hacer uso de los recursos prescritos en el Código Municipal cuando la Administración Pública en aplicación al ius puniendi del Estado, impone sanciones a las conductas calificadas como infracciones al ordenamiento respectivo.
+VIII.- Que de conformidad a los Considerandos anteriores se vuelve necesario realizar la reforma al Código Municipal consistente en que los administrados puedan presentar recurso de apelación para ante el Concejo Municipal, de toda resolución administrativa de carácter sancionatorio o no, pronunciada por el Alcalde o funcionario delegado.
+Por tanto,
+en uso de sus facultades Constitucionales y a iniciativa de la Diputada Eeileen Auxiliadora Romero Valle.
+DECRETA las siguientes:
+REFORMAS AL CÓDIGO MUNICIPAL
