@@ -1,0 +1,10 @@
+DECRETO N° 393
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que la Constitución en su Art. 131, ordinal 19° establece que una de las atribuciones de la Asamblea Legislativa es elegir por votación nominal y pública al Presidente y Magistrados del Tribunal Supremo Electoral, entre otros funcionarios.
+II.- Que el artículo 208 de la Constitución, establece que “Habrá un Tribunal Supremo Electoral que estará formado por cinco Magistrados, quienes durarán cinco años en sus funciones y serán elegidos por la Asamblea Legislativa. Tres de ellos de cada una de las ternas propuestas por los tres partidos políticos o coaliciones legales que hayan obtenido mayor número de votos en la última elección presidencial. Los dos Magistrados restantes serán elegidos con el voto favorable de por lo menos los dos tercios de los Diputados electos, de dos ternas propuestas por la Corte Suprema de Justicia, quienes deberán reunir los requisitos para ser Magistrados de las Cámaras de Segunda Instancia, y no tener ninguna afiliación partidista.”
+III.- Que, asimismo, la Disposición a que hace referencia el Considerando que antecede, entre otras cosas, establece, que habrá cinco Magistrados suplentes elegidos en igual forma que los propietarios. Si por cualquier circunstancia no se propusiere alguna terna, la Asamblea Legislativa hará la respectiva elección sin la terna que faltare.
+IV.- Que la Sala de lo Constitucional ha dispuesto parámetros para la elección de funcionarios de segundo grado, especialmente cuando éstos representarán a una institución que debe cumplir funciones de orden jurisdiccional.
+V.- Que para la presente elección se han verificado tanto los requisitos constitucionales como legales y jurisprudenciales para garantizar el cumplimiento de los principios de democracia, pluralismo, participación, publicidad y transparencia, mismos que son de vital importancia para este tipo de elección secundaria.
+POR TANTO,
+en uso de sus facultades Constitucionales, establecidas en los artículos 131 ordinal 19°, y 208 de la Constitución.
+DECRETA:
