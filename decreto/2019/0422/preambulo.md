@@ -1,0 +1,12 @@
+DECRETO N° 422
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que el artículo 53 de la Constitución establece que el derecho a la cultura es inherente a la persona humana, razón por la cual es obligación y finalidad primordial del Estado su conservación, fomento y difusión.
+II.- Que asimismo el artículo 63 de la relacionada Constitución establece que la riqueza artística, histórica y arqueológica del país forma parte del tesoro cultural salvadoreño, el cual queda bajo la salvaguarda del Estado y sujeto a Leyes especiales para su conservación.
+III.- Que de conformidad con el artículo 131, ordinal 11° de la Constitución, es facultad de esta Asamblea Legislativa decretar de manera general, beneficios e incentivos fiscales o de cualquier naturaleza, para la promoción de actividades culturales, científicas, agrícolas, industriales o de otra índole.
+IV.- Que la escultura es el arte de crear formas, objetos o figuras en tres dimensiones con un material cualquiera como barro, cera, yeso, madera, piedra, bronce y plásticos.
+V.- Que en 1986 la Universidad de El Salvador, emitió el Decreto que determina la fundación de la Escuela de Artes Plásticas, estableciendo así la Licenciatura en Artes Plásticas, incluyendo en dicha carrera la especialidad de escultura; ya que en un sentido genérico, se entiende por escultura la obra artística plástica realizada por el escultor.
+VI.- Que mediante Decreto Legislativo N° 442 de fecha 11 de agosto de 2016, publicado en el Diario Oficial N° 159, Tomo N° 412, del 30 del mismo mes y año, se emitió la Ley de Cultura, cuyo objeto es establecer el régimen jurídico que desarrolle, proteja y promueva la cultura, así como los principios, definiciones, institucionalidad y marco legal que fundamenta la política estatal en dicha materia; con la finalidad de proteger los derechos culturales reconocidos por la Constitución y Tratados internacionales vigentes.
+VII.- Que en vista de lo anterior se hace necesario fomentar y difundir la escultura creada por la sociedad salvadoreña, tomando en cuenta la diversidad cultural de sus pueblos.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa de las Diputadas y los Diputados: Norman Noel Quijano González, Rodolfo Antonio Parker Soto, Mario Marroquín Mejía, Lucía del Carmen Ayala de León, Tomás Emilio Corea Fuentes, Margarita Escobar, Mártir Arnoldo Marín Villanueva, Jorge Uriel Mazariego Mazariego, Carlos Armando Reyes Ramos, Donato Eugenio Vaquerano Rivas y Ricardo Andrés Velásquez Parker.
+DECRETA:
