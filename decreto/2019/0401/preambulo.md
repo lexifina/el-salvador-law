@@ -1,0 +1,9 @@
+DECRETO N° 401
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que la Constitución de la República de El Salvador establece en su artículo 2, inciso primero, entre otras obligaciones del Estado, proteger el derecho al trabajo; en consecuencia el Estado debe crear y reformar Leyes que permitan la realización del mismo, garantizando una manera legal y factible para el desarrollo de las actividades de fabricación, importación, exportación, comercio de armas, municiones, explosivos y artículos similares.
+II.- Que mediante Decreto Legislativo Nº 810, de fecha 25 de septiembre de 2014, publicado en el Diario Oficial N º 198, Tomo N ° 405, del 24 de octubre de ese mismo año, se emitió la Ley Especial para la Regulación y Control de las Actividades Relativas a la Pirotecnia, para contar con una normativa especial y dar certeza jurídica al sector relacionado con el mismo.
+III.- Que no obstante la referida Ley tiene varios años desde su entrada en vigencia, se ha constatado la necesidad e importancia de reformar algunos artículos para facilitar los mecanismos de acceso al artesano y regular medidas externas o de entorno, medidas internas de fabricación, distancias, cargas de mezclas píricas relacionadas al almacenaje y fabricación.
+IV.- Que en virtud de lo anterior, se vuelve pertinente emitir reformas a la referida L e y , que den lugar a que las personas, tanto naturales como jurídicas, alcancen los objetivos de la misma.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa de los Diputados: José Antonio Almendáriz Rivas, Ana Mercedes Larrave de Ayala, Bonner Francisco Jiménez Belloso, Jorge Schafik Handal Vega Silva, Juan Carlos Mendoza Portillo y Mauricio Ernesto Vargas Valdez, DECRETA: las siguientes:
+REFORMAS A LA LEY ESPECIAL PARA LA REGULACIÓN Y CONTROL DE LAS ACTIVIDADES RELATIVAS A LA PIROTECNIA
