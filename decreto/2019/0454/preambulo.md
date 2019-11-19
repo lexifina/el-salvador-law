@@ -1,0 +1,9 @@
+DECRETO N° 454
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que el artículo 92 ordinal 3° de la Constitución de la República y el artículo 12 de la Ley de Distinciones Honoríficas, Gratificaciones y Títulos, establecen que podrán obtener la calidad de salvadoreños por naturalización las personas extranjeras que por servicios notables prestados a la República, obtengan esa calidad del Órgano Legislativo.
+II.- Que el deporte es un medio de sano esparcimiento que pone en alto el nombre de El Salvador en las competiciones internacionales, siendo la disciplina deportiva del fútbol la que une a todos los salvadoreños.
+III.- Que el futbolista Guillermo Nicolás Stradella, de 26 años de edad, de nacionalidad argentina, actualmente tiene residencia temporal en la Ciudad de Santa Ana, donde juega a nivel profesional en el Club Deportivo FAS.
+IV.- Que de parte de Guillermo Nicolás Stradella se ha recibido solicitud para obtener de este Órgano de Estado la calidad de Salvadoreño por naturalización por los sobresalientes aportes brindados al deporte nacional, ya que cuenta con una amplia trayectoria en el balompié salvadoreño, habiendo participado en el fútbol nacional desde el Torneo Apertura 2016 con el Club Deportivo FAS, sumando a la fecha seis torneos cortos, convirtiéndose en uno de los extranjeros con más minutos jugados en los últimos años, haciendo sobresalir futbolísticamente a nuestro País a nivel nacional e internacional, lo que lo ha llevado a ser un jugador profesional muy querido por la afición salvadoreña, demostrando valores a las nuevas generaciones y una gran identidad hacia nuestro país, por lo que es procedente concederle la calidad de “SALVADOREÑO POR NATURALIZACIÓN”.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa del Diputado: Jorge Adalberto Josué Godoy Cardoza.
+DECRETA:
