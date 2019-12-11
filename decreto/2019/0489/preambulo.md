@@ -1,0 +1,9 @@
+DECRETO N° 489
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que por Decreto Legislativo N° 220, de fecha 19 de enero de 2007, publicado en el Diario Oficial N° 31, Tomo 374, del 15 de febrero de ese mismo año, se emitió la Ley del Centro Internacional de Ferias y Convenciones de El Salvador, la cual tiene entre otras finalidades la de promover al país y a la Región Centroamericana a nivel internacional, mediante la realización de ferias, exposiciones, congresos, convenciones o cualquier otro evento de naturaleza semejante.
+II.- Que el evento denominado “EXPOSICIÓN COMERCIAL DE LA REPÚBLICA POPULAR CHINA”, organizado por la Asociación Salvadoreña de Amistad con el Pueblo de China (ASACHI), ha venido promoviendo y desarrollando desde el año 2010, productos y tecnologías para el comercio, la industria, bienes y servicios entre los empresarios salvadoreños y sus homólogos de la República Popular China.
+III.- Que durante el período del 20 al 23 de diciembre de 2019, se realizará la “VI EXPOSICIÓN COMERCIAL DE LA REPÚBLICA POPULAR DE CHINA”, la cual permitirá a los empresarios establecer nuevos vínculos comerciales, mediante una plataforma que les facilite la cooperación comercial, las ruedas de negocio que les posibilitarán el incremento de las relaciones económicas y de inversión.
+IV.- Que con el propósito de incentivar a los expositores y a los empresarios salvadoreños a establecer lazos comerciales, es necesario otorgar a los participantes un régimen fiscal especial con carácter temporal.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa de los Diputados Yanci Guadalupe Urbina González, Reynaldo Antonio López Cardoza, Damián Alegría, José Antonio Almendáriz Rivas, Margarita Escobar, Julio César Fabián Pérez, Jorge Antonio Juárez Morales, Jorge Uriel Mazariego Mazariego, Juan José Martel y Guadalupe Antonio Vásquez Martínez.
+DECRETA:
