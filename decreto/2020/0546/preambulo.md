@@ -1,0 +1,9 @@
+DECRETO N° 546
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I. Que el Sacerdote Pablo Enrique Castillo Vargas, nació el 25 de enero de 1926 en el Departamento de Usulután; el año recién pasado cumplió 66 años de haber sido ordenado como Sacerdote de la Iglesia Católica un 25 de octubre de 1953, iniciando su trabajo sacerdotal en la Catedral Basílica de la Ciudad San Miguel por el Obispo Monseñor Miguel Ángel Machado.
+II. Que el Sacerdote Pablo Enrique Castillo Vargas, ha dirigido la construcción de más de 130 Iglesias en los diferentes Municipios de la Zona Oriental; ha servido en las Parroquias San Felipe, San Rafael Arcángel, San Carlos Borromeo, Santa Rosa de Lima, San Juan Bautista, y en los últimos 30 años en la Parroquia El Señor del Calvario, ubicada en el Municipio de San Miguel, Departamento de San Miguel.
+III. Que Monseñor Pablo Castillo fue de los primeros Sacerdotes que dirigió “Caritas de El Salvador”, que es una fundación de la Iglesia Católica que promueve la acción social y la promoción integral del ser humano, con especial atención a los más necesitados; fue miembro del Colegio de Consultores de los Obispos Monseñor Graciano, Monseñor Álvarez, Monseñor Tobar Astorga y Monseñor Miguel Ángel Morán.
+IV. Que en el año 2015 fue galardonado como “Hijo Meritísimo de San Miguel”, otorgado por la Alcaldía Municipal; su trabajo pastoral se ha caracterizado por su humildad y sencillez al servicio de la iglesia; ha estado cerca de las familias, enfermos, pobres y su afán ha sido evangelizar a ejemplo a Cristo.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa de los Diputados y las Diputadas: Lucía del Carmen Ayala de León, José Edgar Escolán Batarse, Bonner Francisco Jiménez Belloso, Carlos Armando Reyes Ramos y Guadalupe Antonio Vásquez Martínez.
+DECRETA:
