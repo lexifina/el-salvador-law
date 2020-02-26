@@ -1,0 +1,7 @@
+DECRETO N° 567
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que por Decreto Legislativo N° 511 de fecha 5 de diciembre de 2019, publicado en el Diario Oficial N° 236, Tomo N° 425, del 13 de diciembre del mismo año, esta Asamblea autorizó al Órgano Ejecutivo en el Ramo de Hacienda, para que por medio de su titular o del representante que él designare, suscribiera en nombre del Estado y el Gobierno de la República de El Salvador, un Contrato de Préstamo con el Banco Centroamericano de Integración Económica (BCIE), denominado “Construcción, Equipamiento y Modernización de la Oficinas Centrales de la Fiscalía General de la República de El Salvador”, por un monto de hasta VEINTICINCO MILLONES TRESCIENTOS TREINTA Y OCHO MIL QUINIENTOS OCHENTA Y SEIS 48/100 DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA (US$25,338,586.48), complementario al Préstamo BCIE 2146.
+II.- Que el referido Contrato de Préstamo fue suscrito el 5 de febrero de 2020, por el señor Ministro de Hacienda, en correspondencia a la autorización conferida por el Decreto Legislativo N° 511 antes relacionado.
+III.- Que en razón de que se han satisfecho las exigencias de orden legal requeridas en nuestra legislación, procede aprobar el Contrato de Préstamo antes mencionado, que ha sido sometido a esta Asamblea, para la cual se ha dado cumplimiento a lo establecido en el artículo 148 de la Constitución de la República.
+POR TANTO,
+en uso de sus facultades Constitucionales, DECRETA:
