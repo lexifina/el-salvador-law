@@ -1,0 +1,10 @@
+DECRETO N° 581
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que el artículo 117 de la Constitución de la República, prescribe que es deber del Estado y de interés social la protección de los recursos naturales, así como la diversidad e integridad del medio ambiente, para garantizar el desarrollo sostenible.
+II.- Que en El Salvador se aprobó y promulgó, mediante Decreto Legislativo N° 233, publicado en el Diario Oficial N° 79, Tomo N° 339, del 4 de mayo de 1998, la “Ley del Medio Ambiente”, que tiene como objeto, entre otros, la protección, conservación y recuperación del medio ambiente; el uso sostenible de los recursos naturales que permitan mejorar la calidad de vida de las presentes y futuras generaciones, así como también, normar la gestión ambiental, pública y privada y la protección ambiental como obligación básica del Estado, los Municipios y los habitantes en general.
+III.- Que pese a la relacionada legislación y a los esfuerzos de organismos gubernamentales y no gubernamentales, la contaminación de los recursos hídricos sigue siendo un problema nacional.
+IV.- Que el Lago de Ilopango es el lago más grande de nuestro país y el único pulmón acuático del gran San Salvador, coexistiendo en sus cercanías una amplia biodiversidad, que benefician a más de un millón de personas que residen en los catorce Municipios que están a su alrededor.
+V.- Que es necesario sensibilizar y educar a la población sobre la importancia de cuidar y conservar el lago, a través de acciones dirigidas a la sostenibilidad ambiental en el territorio de la cuenca y realizar actividades de promoción de campañas de limpieza y turismo responsable.
+VI.- Que por las razones expuestas es procedente declarar el doce de marzo de cada año, "Día Nacional del Lago de Ilopango”.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa de las Diputadas y los Diputados: Guillermo Antonio Gallegos Navarrete, Alberto Armando Romero Rodríguez, Rodolfo Antonio Parker Soto, Patricia Elena Valdivieso de Gallardo, Rebeca Abigail Cervantes Godoy y Rosa María Romero. DECRETA:
