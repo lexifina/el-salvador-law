@@ -1,0 +1,10 @@
+DECRETO N° 588
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que de conformidad con lo que establece la Constitución de la República, en su artículo 131 ordinal 22°, corresponde a la Asamblea Legislativa el conceder a personas o poblaciones, títulos, distinciones honoríficas y gratificaciones compatibles con la forma de gobierno establecida, por servicios relevantes prestados a la Patria.
+II.- Que el artículo 1 de la Ley de Distinciones Honoríficas, Gratificaciones y Títulos, aprobada por Decreto Legislativo N° 154 de fecha 15 de octubre del año 2009, publicada en el Diario Oficial N° 213, Tomo 385, del 13 de noviembre del mismo año, dispone que la misma tiene por finalidad promover, estimular y reconocer los aportes humanitarios, el desarrollo intelectual, las habilidades y los valores espirituales, cívicos y morales, que contribuyan al desarrollo o prestigio de la nación.
+III.- Que asimismo, el artículo 15 de la referida Ley acota que las nominaciones de Villa y de Ciudad constituyen título distintivo que se otorga a las poblaciones que hayan logrado un determinado desarrollo, que les permita niveles mínimos de satisfacción social para sus habitantes, cuantificables mediante los requisitos que establece la presente Ley.
+IV.- Que el Municipio de Comalapa, del Departamento de Chalatenango, teniendo la calidad aún de Pueblo, adquirida por Decreto Legislativo N° 179 de fecha 11 de diciembre del año de 1997, publicado en el Diario Oficial N° 239, Tomo 337, del 22 del mismo mes y año, ha logrado desarrollarse en diferentes aristas, tanto económicas como sociales y ha dotado de servicios básicos y de educación y actividades comerciales, agrícolas y ganaderas, logrando así desarrollar niveles óptimos de satisfacción a sus habitantes.
+V.- Que, tal como lo señalan los anteriores Considerandos, el Municipio de Comalapa, Departamento de Chalatenango, reúne todos los requisitos de la mencionada Ley para concederle el Título de Villa.
+Por tanto,
+en uso de sus facultades Constitucionales y a iniciativa del Diputado Reynaldo Antonio López Cardoza.
+DECRETA:
