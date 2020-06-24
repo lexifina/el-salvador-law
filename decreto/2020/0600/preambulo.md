@@ -1,0 +1,11 @@
+DECRETO N° 600
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que el artículo 37 de la Constitución dispone, que el trabajo es una función social, que goza de la protección del Estado y no se considera artículo de comercio. Asimismo, regula que el Estado empleará todos los recursos que estén a su alcance para proporcionar ocupación al trabajador manual o intelectual, y para asegurar a él y a su familia las condiciones económicas de una existencia digna.
+II.- Que de acuerdo al Foro de Diálogo Mundial sobre las dificultades y oportunidades del Teletrabajo para los Trabajadores y Empleadores en los Sectores de Servicios de Tecnología de la Información y las Comunicaciones y Financiero, organizado por la Organización Internacional del Trabajo, representantes de gobiernos, trabajadores y empleadores coincidieron en que el Teletrabajo aporta numerosos beneficios sociales y laborales, promueve el trabajo decente, beneficia a trabajadores con responsabilidades familiares, accede a una fuerza de trabajo más amplia y diversa, así como también, es una estrategia para hacer frente a los problemas medioambientales y de congestión urbana.
+III.- Que es necesario aprobar una Ley para reconocer, regular y fomentar el Teletrabajo, como una nueva modalidad en las relaciones laborales que vinculan a trabajadores y empleadores públicos y privados, que garantice los derechos laborales vigentes en la Constitución y resto de legislación, lo cual vendrá a dinamizar el mercado laboral y fortalecer la economía del país.
+IV.- Que esta nueva legislación también servirá para implementar el Teletrabajo en el sector público y municipalidades, y con ello aprovechar las tecnologías de la información y las comunicaciones, para prestar mejores servicios a la población, eficiencia en el uso de fondos públicos, disminución del gasto y mejora en los tiempos de respuesta.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa de las y los Diputados René Alfredo Portillo Cuadra, Silvia Estela Ostorga de Escobar, David Ernesto Reyes Molina y Marcela Guadalupe Villatoro Alvarado.
+DECRETA la siguiente:
+LEY DE REGULACIÓN DEL TELETRABAJO
+CAPÍTULO I DISPOSICIONES GENERALES OBJETO
