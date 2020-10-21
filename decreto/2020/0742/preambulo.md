@@ -1,0 +1,9 @@
+DECRETO N° 742
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO
+I.- Que por Decreto Legislativo N° 584 de fecha 5 de marzo de dos mil veinte, publicado en el Diario Oficial N° 47, Tomo 426 del 9 del mismo mes y año se aprobó el Presupuesto Especial Extraordinario para el Evento Electoral 2021, para la elección de Diputados y Diputadas a la Asamblea Legislativa, al de Parlamento Centroamericano (PARLACEN) e Integrantes de Consejos Municipales.
+II.- Que por Decreto Legislativo N° 690 de fecha 16 de julio de 2020, publicado en el Diario Oficial N° 158, Tomo 428, de fecha 7 de agosto de 2020, se emitieron reformas al Decreto a que se refiere el considerando anterior, con el objeto de exonerar del pago de todo tipo de impuestos, incluyendo el de transferencia de bienes muebles y a la prestación de servicios (IVA) y de bodegaje, los bienes que el tribunal adquiera con recursos del referido presupuesto.
+III.- Que con el propósito de trasparentar la adquisición de bienes con el referido presupuesto, el Tribunal ha realizado algunas compras a través de la Bolsa de Productos y Servicios negociando con estos, precios más bajos al considerar que la introducción de los mismos estarán exentos de pago de todo tipo de impuestos.
+IV.- Que el contenido del numeral 8 del referido presupuesto extraordinario no comprende la excepción de aquellos bienes que se adquieran en la Bolsa de Productos y Servicios, por lo que es conveniente adicionar al mismo, tres numerales que faciliten la adquisición de dichos bienes en el mercado bursátil. POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa de los Diputados Mario Antonio Ponce López y Alberto Armando Romero Rodríguez.
+DECRETA, las siguientes:
+REFORMAS AL DECRETO LEGISLATIVO N° 584 DE FECHA 5 DE MARZO DE DOS 2020, PUBLICADO EN EL DIARIO OFICIAL N° 47, TOMO 426 DEL 9 DEL MISMO MES Y AÑO
