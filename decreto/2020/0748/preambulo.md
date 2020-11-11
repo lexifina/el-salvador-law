@@ -1,0 +1,8 @@
+DECRETO Nº 748
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que el 3 de mayo de 2019, fue suscrita la Decisión Nº 18 al Tratado de Libre Comercio entre la República de Colombia y las Repúblicas de El Salvador, Guatemala y Honduras.
+II.- Que dicho Instrumento ha sido aprobado por el Órgano Ejecutivo, mediante Acuerdo Nº 573/2020 del 8 de julio de 2020 y sometido a consideración de esta Asamblea Legislativa para su ratificación.
+III.- Que el Instrumento a que se hace referencia en el Considerando anterior no contiene ninguna disposición contraria a la Constitución, siendo procedente su ratificación.
+POR TANTO,
+en uso de la potestad establecida en el Art. 131, ordinal 7º de la Constitución en relación con el Art. 168, ordinal 4º de la misma, y a iniciativa del Presidente de la República por medio de la Ministra de Relaciones Exteriores.
+DECRETA:
