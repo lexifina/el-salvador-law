@@ -1,0 +1,9 @@
+DECRETO N° 799
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que mediante Decreto Legislativo N° 608, de fecha 26 de marzo de 2020, publicado en el Diario Oficial N° 63, Tomo N° 426, de la misma fecha, esta Asamblea Legislativa autorizó al Órgano Ejecutivo en el Ramo de Hacienda para que gestione la obtención de recursos hasta por la suma de DOS MIL MILLONES 00/100 DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA (US$2,000,000,000.00), a través de la emisión de Títulos Valores de Crédito a ser colocados indistintamente en el Mercado Nacional o Internacional, o bien, por medio de la contratación de Créditos por el citado monto, o por una combinación de ambas operaciones, hasta completar el monto que se autoriza por medio del citado Decreto; destinados para financiar el Fondo de Emergencia, Recuperación y de Reconstrucción Económica del país, por los efectos de la Pandemia a causa del COVID-19.
+II.- Que el Gobierno de la República de El Salvador realiza esfuerzos orientados a prevenir, detectar y responder a la amenaza planteada por el COVID-19 y fortalecer el Sistema Nacional de Salud Pública.
+III.- Que para la consecución de lo anterior, el Gobierno de El Salvador ha gestionado recursos con el Fondo OPEP para el Desarrollo Internacional (OFID), por un monto de hasta QUINCE MILLONES DE DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA (US$15,000,000.00), para financiar el "Proyecto de Respuesta de El Salvador ante el COVID-19".
+IV.- Que en atención al o antes expuesto y en base a lo establecido en el Art. 148 de la Constitución de la República, es conveniente autorizar al Órgano Ejecutivo en el Ramo de Hacienda, para que suscriba el mencionado Convenio de Préstamo.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa del Presidente de la República, por medio del Ministro de Hacienda.
+DECRETA:
