@@ -1,0 +1,10 @@
+DECRETO No 743
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que el artículo 101 de la Constitución de la República establece que el Estado promoverá el desarrollo económico y social mediante el incremento de la producción, la productividad y la racional utilización de los recursos y con igual finalidad, fomentará los diversos sectores de la producción y defenderá el interés de los consumidores.
+II.- Que igualmente el artículo 102 garantiza la libertad económica, en lo que no se oponga al interés social. Asimismo, establece que el Estado fomentará y protegerá la iniciativa privada dentro de las condiciones necesarias para acrecentar la riqueza nacional y para asegurar los beneficios de esta al mayor número de habitantes del país.
+III.- Que conforme al artículo 2 de la Carta Magna, toda persona tiene derecho a la seguridad jurídica; por lo que el Estado debe crear un marco legal que brinde seguridad a los usuarios de las comunicaciones electrónicas y a las transacciones autorizadas mediante las aplicaciones de la tecnología o la suscripción electrónica de las mismas, brindándoles validez jurídica.
+IV.- Que debe modernizarse la legislación aplicable a los títulos valores, para que puedan emitirse y circular a través de medios electrónicos, cumpliendo con los requisitos establecidos en el Código de Comercio, en concordancia con los principios de neutralidad tecnológica y equivalencia funcional.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa de las y los Diputados: Margarita Escobar, José Luis Urías, Rodolfo Antonio Martínez, Mayteé Gabriela Iraheta Escalante, Juan José Martel, Arnoldo Marín Villanueva, José Javier Palomo Nieto y Francisco José Zablah Safie; y con el apoyo de las y los Diputados: José Francisco Merino López, Rosa María Romero, José Andrés Hernández Ventura, Hortensia Margarita López Quintana, José Serafín Orantes Rodríguez y Sonia Maritza López Alvarado.
+DECRETA la siguiente:
+LEY DE TÍTULOS VALORES ELECTRÓNICOS Objeto y Ámbito de Aplicación
