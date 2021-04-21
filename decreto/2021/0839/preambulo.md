@@ -1,0 +1,9 @@
+DECRETO N° 839
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que de conformidad con el artículo 131, ordinal 22 de la Constitución de la República, es facultad de este Órgano de Estado, conceder a personas o poblaciones, títulos, distinciones honoríficas y gratificaciones, compatibles con la forma de gobierno establecida, por servicios relevantes prestados a la Patria.
+II.- Que el artículo 6, literal a) de la Ley de Distinciones Honoríficas, Gratificaciones y Títulos, establece que las distinciones honoríficas de Hijo o Hija Meritísima de El Salvador, constituye una altísima distinción y se otorgará a las personas salvadoreñas que se dediquen o se hayan dedicado a la práctica de actividades humanitarias y altruistas, o por sus trascendentales aportes o servicios al conocimiento humano, de un modo tal, que dicho aporte represente un beneficio nacional, regional o universal.
+III.- Que el Padre Andreu Oliva de la Esperanza, S.J. ha contribuido activamente al fortalecimiento de la sociedad salvadoreña y desarrollo de la comunidad universitaria, con sus incidencia desde diversas áreas como Educación, Derechos Humanos, Gobernanza y Diálogo
+IV.- Que indudablemente el Padre Andreu Oliva de la Esperanza, S.J. con sus acciones ha fomentado el fortalecimiento institucional y visibilización de las comunidades más desposeídas, representando un beneficio nacional digno de ser reconocido.
+V.- Que, en virtud de los méritos antes señalados, es procedente otorgar la Distinción Honorífica de "HIJO MERITISIMO DE EL SALVADOR", al ciudadano Andreu Oliva de la Esperanza, S.J., en reconocimiento a su noble labor en El Salvador.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa de los Diputados y Diputadas Mario Antonio Ponce López, Yanci Guadalupe Urbina González y Carlos Armando Reyes Ramos, DECRETA la siguiente:
