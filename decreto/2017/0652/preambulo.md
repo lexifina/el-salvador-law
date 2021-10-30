@@ -1,0 +1,8 @@
+DECRETO N° 652
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que de conformidad al artículo 172 de la Constitución, corresponde al Órgano Judicial la potestad de juzgar y hacer ejecutar lo Juzgado en materia civil, mercantil y laboral, entre otras, a través de los Juzgados de Primera Instancia y Cámaras de Segunda Instancia; y que la organización y funcionamiento de éstos estarán determinados por la Ley.
+II.- Que el artículo 51, numeral 6), de la Ley Orgánica Judicial, establece que es una atribución de la Corte Plena, remitir al Órgano Legislativo iniciativas relativas a la jurisdicción y competencia de los Tribunales y a la organización de los mismos, referida a su creación, unión, separación, conversión, supresión y demás que requieran para una pronta y cumplida administración de justicia.
+III.- Que en atención a los estudios que periódicamente realiza la Corte Suprema de Justicia y en el marco de las políticas de racionalización y óptimo uso de los recursos del Estado, con base en las estadísticas de cargas de trabajo, se advierte la necesidad de ampliar la competencia de la Cámara Ambiental de Segunda Instancia con residencia en Santa Tecla, Departamento de La Libertad, y especializar la competencia de la Cámara de la Cuarta Sección del Centro, con residencia en la misma Ciudad y Departamento.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa de la Corte Suprema de Justicia. DECRETA, las siguientes:
+REFORMAS A LA LEY ORGÁNICA JUDICIAL RELATIVAS A LA COMPETENCIA DE LA CÁMARA DE LA CUARTA SECCIÓN DEL CENTRO Y CÁMARA AMBIENTAL DE SEGUNDA INSTANCIA
