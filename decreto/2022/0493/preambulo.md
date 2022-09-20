@@ -1,0 +1,5 @@
+DECRETO No. 493 LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I. Que la Asociación Lumen Dos Mil de El Salvador, que puede abreviarse como Lumen Dos mil de El Salvador, o Lumen Dos Mil, tiene a nivel Nacional una trayectoria difundiendo valores culturales, humanos, morales y éticos a través de diferentes medios de comunicación social, procurando que dichos valores lleguen a la mejor audiencia posible, sin distinción de credo, raza, sexo o nacionalidad.
+II. Que en esta ocasión Lumen Dos Mil, para llevar a cabo su rifa anual, ha solicitado a esta Asamblea Legislativa, la exoneración del pago de los impuestos respectivos por la introducción de un vehículo para su posterior rifa, a efecto de poder continuar con su labor, ya que los fondos recaudados servirán para continuar con el desarrollo de los diferentes programas culturales y de evangelización en beneficio del país. POR TANTO,
+en uso de sus facultades constitucionales y a iniciativa de los diputados Rodrigo Javier Ayala Claros, Christian Reynaldo Guevara Guadrón, Edgardo Antonio Meléndez Mulato y de las diputadas Katheryn Alexia Rivas González y Helen Morena Jovel de Tobar.
+DECRETA:
