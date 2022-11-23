@@ -1,0 +1,6 @@
+DECRETO No. 567 LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I. Que el Gobierno de la República de El Salvador tiene el propósito de mejorar la competitividad internacional y nacional a nivel turístico del país, lo que permitirá aumentar el gasto turístico por visitante; incrementar el empleo turístico, en particular el empleo formal y reducir las brechas de género a nivel sectorial; asimismo, aumentar la inversión privada turística, fortalecer la capacidad institucional sectorial y reforzar la sostenibilidad medio ambiental de los destinos turísticos salvadoreños;
+II. Que para la consecución de lo anterior, se ha gestionado con el Banco Interamericano de Desarrollo (BID), un Contrato de Préstamo por un monto de hasta CIENTO SEIS MILLONES DE DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA (US$106,000,000.00), para financiar el “Programa de Apoyo a la Recuperación y Expansión del Sector Turismo en El Salvador”;
+III. Que en atención a lo antes expuesto y con base a lo establecido en el Art. 148 de la Constitución de la República, es conveniente autorizar al Órgano Ejecutivo en el Ramo de Hacienda, para que suscriba el Contrato de Préstamo mencionado en el considerando anterior.
+POR TANTO,
+en uso de sus facultades constitucionales y a iniciativa del Presidente de la República, por medio del Ministro de Hacienda, DECRETA:
