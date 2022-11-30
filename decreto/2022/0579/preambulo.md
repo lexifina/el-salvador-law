@@ -1,0 +1,5 @@
+DECRETO No. 579 LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I. Que el Gobierno de la República de El Salvador, tiene el propósito de mejorar las condiciones de circulación en la red vial nacional no pavimentada terciaria y rural, que contribuyan a aumentar la actividad económica y la generación de oportunidades de empleo en la población beneficiada directa e indirectamente con las intervenciones a realizar en ese ámbito.
+II. Que para la consecución de lo anterior, se ha gestionado con el Banco Interamericano de Desarrollo (BID), un Contrato de Préstamo por un monto de hasta CIEN MILLONES DE DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA (US$100,000,000.00), para financiar el “Programa de Caminos Rurales”;
+III. Que en atención a lo antes expuesto y con base a lo establecido en el Art. 148 de la Constitución de la República, es conveniente autorizar al Órgano Ejecutivo en el Ramo de Hacienda, para que suscriba el Contrato de Préstamo mencionado en el considerando anterior.
+POR TANTO, en uso de sus facultades Constitucionales y a iniciativa del Presidente de la República, por medio del Ministro de Hacienda, DECRETA:
