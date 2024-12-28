@@ -1,0 +1,10 @@
+ASAMBLEA LEGISLATIVA REPÚBLICA DE EL SALVADOR DECRETO Nº 527
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR, CONSIDERANDO:
+I.- Que la Constitución reconoce a la persona humana como el origen y el fin de la actividad del Estado, que está organizado para la consecución de la justicia y del bien común; así mismo declara de interés social la protección, restauración, desarrollo y aprovechamiento de los recursos naturales. Establece además la colaboración mutua entre el Gobierno Central y los Gobiernos Locales para el desarrollo de planes nacionales o locales que sean de beneficio público.
+II.- Que para lograr un futuro sustentable y sostenible para El Salvador, es necesario establecer un marco normativo que contenga un enfoque de economía circular para la gestión integral de residuos y permita establecer un sistema que mejore el manejo de los residuos, desde el punto de vista ambiental, económico y social, promoviendo medidas para minimizar la generación de residuos en el origen, maximizar su aprovechamiento y disponer adecuadamente de ellos.
+III.- Que la Ley de Medio Ambiente regula de forma limitada la gestión integral de residuos; por lo que, es necesario contar con un marco normativo que regule especialmente el Sistema de Gestión Integral de Residuos, a manera que se logre un manejo adecuado de los mismos, y se contribuya a la sustentabilidad ambiental.
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa de los Diputados y Diputadas Marta Evelyn Batres Araujo, René Gustavo Escalante Zelaya, Dina Yamileth Argueta Avelar, Rina Idalia Araujo, Raúl Beltrhan, Sara Carrillo, David Ernesto Reyes Molina, Carmen Milena Mayorga Valera, Marcela Guadalupe Villatoro Alvarado; y de los Diputados y Diputadas del Período Legislativo 2018-2021: Lourdes Palacios, Zoila Beatriz Quijada, Yohalmo Edmundo Cabrera, Ana Virginia Morataya y con el apoyo de los Diputados Rodolfo Antonio Parker Soto, Reinaldo Alcides Carballo Carballo y Arnoldo Marín.
+DECRETA la siguiente:
+LEY DE GESTIÓN INTEGRAL DE RESIDUOS Y FOMENTO AL RECICLAJE
+CAPÍTULO I OBJETO Y ÁMBITO DE APLICACIÓN DE LA LEY Objeto
