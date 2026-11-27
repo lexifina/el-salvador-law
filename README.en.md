@@ -11,7 +11,7 @@ The national law of El Salvador as a git history: one file per article, one comm
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is El Salvador's national law, which global-law reads at `el-salvador/national/acts/`.
 
-**What is in it now:** the Constitution of 1983, five codes (the Código Civil, the Código de Comercio, the Código de Trabajo, the Código Penal and the Código Procesal Penal) and 945 decrees of the Asamblea Legislativa (laws, ratified treaties and other legislative decrees), each as one version: today's text with its reforms worked in. [`data/versions.json`](data/versions.json) lists every act with its version; each act's folder has a `README.md` listing its provisions.
+**What is in it now:** the Constitution of 1983, five codes (the Código Civil, the Código de Comercio, the Código de Trabajo, the Código Penal and the Código Procesal Penal) and 1519 decrees of the Asamblea Legislativa (laws, ratified treaties and other legislative decrees), each as one version: today's text with its reforms worked in. [`data/versions.json`](data/versions.json) lists every act with its version; each act's folder has a `README.md` listing its provisions.
 
 Each act is a folder: `constitution/constitucion/`, `code/<code>/` (`code/codigo-de-trabajo/` is the Código de Trabajo, Decreto Legislativo n.º 15 of 1972) and `decreto/<year>/<number>/` (`decreto/1940/0017/` is Decreto N° 17 de 1940, the Ley de Asuetos, Vacaciones y Licencias de los Empleados Públicos; a second decree with the same year and number takes the Índice's view id, `decreto/2015/0961-v3138/`). In it, `art-177.md` is Art. 177 and `art-010-bis.md` Art. 10 bis; a decree's `preambulo.md` holds the text before Art. 1 and `firma.md` the closing and signatures. [`data/paths.json`](data/paths.json) maps each act id to its folder.
 
@@ -73,7 +73,7 @@ A decree with no reform is credited to itself (`D. L. N° 149 de 1934`) and a re
 
 | Source | Kind | Past versions | Notes |
 | --- | --- | --- | --- |
-| [Asamblea Legislativa, Índice Legislativo](https://www.asamblea.gob.sv/leyes-y-decretos/decretos-por-anios) | Official index of legislative decrees | no: the current text, with its list of reforms | The Constitution, the five codes and the 945 decrees, from its PDFs; the Diario Oficial publication of each decree and of its reforms |
+| [Asamblea Legislativa, Índice Legislativo](https://www.asamblea.gob.sv/leyes-y-decretos/decretos-por-anios) | Official index of legislative decrees | no: the current text, with its list of reforms | The Constitution, the five codes and the 1519 decrees, from its PDFs; the Diario Oficial publication of each decree and of its reforms |
 
 ## Licence
 
