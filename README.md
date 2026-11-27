@@ -11,7 +11,7 @@ El derecho nacional de El Salvador como historia de git: un archivo por artícul
 
 Forma parte de [lexifina/global-law](https://github.com/lexifina/global-law), una única historia de git para el derecho de todos los países: este es el derecho nacional de El Salvador, que global-law lee en `el-salvador/national/acts/`.
 
-**Qué contiene ahora:** la Constitución de 1983, cinco códigos (el Código Civil, el Código de Comercio, el Código de Trabajo, el Código Penal y el Código Procesal Penal) y 945 decretos de la Asamblea Legislativa (leyes, tratados ratificados y otros decretos legislativos), cada uno en una versión: el texto actual con sus reformas incorporadas. [`data/versions.json`](data/versions.json) enumera cada norma con su versión; la carpeta de cada norma tiene un `README.md` que enumera sus disposiciones.
+**Qué contiene ahora:** la Constitución de 1983, cinco códigos (el Código Civil, el Código de Comercio, el Código de Trabajo, el Código Penal y el Código Procesal Penal) y 1519 decretos de la Asamblea Legislativa (leyes, tratados ratificados y otros decretos legislativos), cada uno en una versión: el texto actual con sus reformas incorporadas. [`data/versions.json`](data/versions.json) enumera cada norma con su versión; la carpeta de cada norma tiene un `README.md` que enumera sus disposiciones.
 
 Cada norma es una carpeta: `constitution/constitucion/`, `code/<code>/` (`code/codigo-de-trabajo/` es el Código de Trabajo, Decreto Legislativo n.º 15 de 1972) y `decreto/<year>/<number>/` (`decreto/1940/0017/` es el Decreto N° 17 de 1940, la Ley de Asuetos, Vacaciones y Licencias de los Empleados Públicos; un segundo decreto con el mismo año y número toma el identificador de vista del Índice, `decreto/2015/0961-v3138/`). Dentro de ella, `art-177.md` es el Art. 177 y `art-010-bis.md` el Art. 10 bis; el `preambulo.md` de un decreto contiene el texto anterior al Art. 1 y `firma.md` el cierre y las firmas. [`data/paths.json`](data/paths.json) relaciona el identificador de cada norma con su carpeta.
 
@@ -73,7 +73,7 @@ Un decreto sin reformas se atribuye a sí mismo (`D. L. N° 149 de 1934`) y uno 
 
 | Fuente | Tipo | Versiones anteriores | Notas |
 | --- | --- | --- | --- |
-| [Asamblea Legislativa, Índice Legislativo](https://www.asamblea.gob.sv/leyes-y-decretos/decretos-por-anios) | Índice oficial de decretos legislativos | no: el texto vigente, con su lista de reformas | La Constitución, los cinco códigos y los 945 decretos, a partir de sus PDF; la publicación en el Diario Oficial de cada decreto y de sus reformas |
+| [Asamblea Legislativa, Índice Legislativo](https://www.asamblea.gob.sv/leyes-y-decretos/decretos-por-anios) | Índice oficial de decretos legislativos | no: el texto vigente, con su lista de reformas | La Constitución, los cinco códigos y los 1519 decretos, a partir de sus PDF; la publicación en el Diario Oficial de cada decreto y de sus reformas |
 
 ## Licencia
 
