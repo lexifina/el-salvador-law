@@ -1,0 +1,21 @@
+{
+ "corpus": "sv/national/acts",
+ "path": "el-salvador/national/acts",
+ "acts": 1532,
+ "future_branch": "futuro",
+ "publisher": "Asamblea Legislativa de la República de El Salvador (Índice Legislativo)",
+ "name": "El Salvador",
+ "code": "SV",
+ "language": "es",
+ "coverage": "1532 acts, 1532 dated versions from 1934-11-23 to 2026-11-03; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "1934-11-23",
+ "record_to": "2026-11-03",
+ "checked_on": "2026-11-03",
+ "record_note": "Publisher: Asamblea Legislativa de la República de El Salvador (Índice Legislativo).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
