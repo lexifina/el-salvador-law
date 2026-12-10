@@ -279,3 +279,5 @@ Cn · 1 versions, from 2026-05-07 (latest in force: 2026-05-07) · <https://www.
 | Art. 273 | [art-273.md](art-273.md) | 0 |  |
 | Art. 274 | [art-274.md](art-274.md) | 0 |  |
 | Preámbulo | [preambulo.md](preambulo.md) | 0 |  |
+
+Reform notes of the Asamblea Legislativa consolidation (ÍNDICE LEGISLATIVO, reform marks per article, the transitional provisions of D. L. 371/2025 and 481/2025): [notes.json](notes.json). Source PDF sha256 6ac00cf92c5721d377086ed5d15defac08565417fa7e2daca7ee448b72a0f5c8.
