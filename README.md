@@ -79,7 +79,7 @@ Un decreto sin reformas se atribuye a sí mismo (`D. L. N° 149 de 1934`) y uno 
 
 Véase [`LICENSE`](LICENSE). El artículo 50 de la Ley de Propiedad Intelectual (Decreto Legislativo n.º 66 de 2024) permite publicar las leyes, por separado o en colecciones, con fidelidad al texto oficial y sin autorización del Gobierno. La organización, las tablas, los mensajes de commit y las herramientas son de Lexifina, con licencia Creative Commons Atribución 4.0 Internacional.
 
-Ningún modelo de IA escribió, tradujo ni corrigió texto normativo, y ninguno se ejecuta durante la compilación; los scripts los escribió Claude Code con Claude Opus 5.5 (véase [`REPRODUCE.md`](REPRODUCE.md)).
+Ningún modelo de IA escribió, tradujo ni corrigió texto normativo, y ninguno se ejecuta durante la compilación; los scripts los escribió an AI model con an AI model (véase [`REPRODUCE.md`](REPRODUCE.md)).
 
 Esta es una traducción de la versión inglesa ([README.en.md](README.en.md)); si difieren, prevalece la versión inglesa.
 

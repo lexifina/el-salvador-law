@@ -79,7 +79,7 @@ A decree with no reform is credited to itself (`D. L. N° 149 de 1934`) and a re
 
 See [`LICENSE`](LICENSE). Article 50 of the Ley de Propiedad Intelectual (Decreto Legislativo n.º 66 of 2024) allows laws to be published, singly or in collections, faithful to the official text and without the Government's authorisation. The arrangement, tables, commit messages and tools are by Lexifina, under the Creative Commons Attribution 4.0 International licence.
 
-No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by Claude Code running Claude Opus 5.5 (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
